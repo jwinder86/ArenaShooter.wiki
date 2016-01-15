@@ -2,10 +2,15 @@
 There are a few options for network architecture, some of which are more preferable than others.
 
 #### Authoritative Server
-In this model, the server runs the game while clients simply predict the server's state between updates.  Clients are also responsible for sending inputs to the server, although the server is ultimately responsible for deciding what to do with the inputs.  There can be some range here in what counts as a client input, ranging from "I pressed the move forward button" to "I am moving forward" to "My position is <x, y, z> and my velocity is <x2, y2, z2>", where each gives the client more authority.  This also has the ability to cause delay for clients since they have to wait for the server to receive their input and they transmit the outcome (updated game state) to them.
+In this model, the server runs the game while clients simply predict the server's state between updates.  Clients are also responsible for sending inputs to the server, although the server is ultimately responsible for deciding what to do with the inputs.  There can be some range here in what counts as a client input, ranging from "I pressed the move forward button" to "I am moving forward" to "My position is <x, y, z> and my velocity is <x2, y2, z2>", where each gives the client more authority.  
+
+The downside of this approach is delay and stuttering problems for the clients.  Delay can occur for clients since they have to wait for the server to receive their input and then transmit the outcome (updated game state) to them.
 
 #### Peer-to-Peer
 In this model, each client fully simulates their own game while trying to get updates from the other clients.  This is not recommended because of the ability for clients to get out of sync and be unable to restore synchronization.
+
+## Connection management
+Everything involved in establishing and maintaining a connection, as well as synchronization of things other than game state.
 
 ## GameObject synchronization
 Some objects need to by synchronized in realtime.  There are two primary components needed to simulate a realtime sync:  state information and prediction information.
