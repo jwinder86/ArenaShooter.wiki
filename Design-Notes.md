@@ -1,4 +1,4 @@
-## Infrastructur
+## Infrastructure
 #### Pooling system
 * Objects placed in pool for reuse rather than destroyed/reallocated
 * Greatly reduces memory churn and GC
@@ -13,7 +13,7 @@
 #### Unit Testing
 * https://www.assetstore.unity3d.com/en/#!/content/13802
 
-## Low Level system
+## Low Level Systems
 #### Damage system
 * Handles all objects which can receive damage
 * Also handles objects which receive force from damaging events (explosions, bullets)
