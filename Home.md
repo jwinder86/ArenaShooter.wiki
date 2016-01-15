@@ -1,3 +1,6 @@
+#ArenaShooter (title pending)
+A third person arena shooter being developed for Windows PC.
+
 ##Project Goals
 1. Get Practice in Coding and Project Management.
 1. Make a game that we enjoy both developing and playing.
