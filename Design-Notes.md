@@ -1,4 +1,4 @@
-## Infrastructure:
+## Infrastructur
 #### Pooling system
 * Objects placed in pool for reuse rather than destroyed/reallocated
 * Greatly reduces memory churn and GC
@@ -13,7 +13,7 @@
 #### Unit Testing
 * https://www.assetstore.unity3d.com/en/#!/content/13802
 
-## Low Level systems:
+## Low Level system
 #### Damage system
 * Handles all objects which can receive damage
 * Also handles objects which receive force from damaging events (explosions, bullets)
@@ -31,7 +31,7 @@
 * Handles all objects which have a health bar and can be killed.
 * OnKilled hook for handling running out of health.
 
-## Player Control:
+## Player Control
 #### 3rd person camera controls
 * Ideally mouse and joystick controls
 * Working version in tech demo
