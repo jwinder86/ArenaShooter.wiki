@@ -11,3 +11,5 @@ A third person arena shooter being developed for Windows PC.
 1. Testbed for experimentation.
 1. Online-Multiplayer game to allow us to actually play together.
 
+# External Links
+[Unity Cloud Build](https://build.cloud.unity3d.com/) is configured for this project.
